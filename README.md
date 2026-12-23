@@ -14,25 +14,56 @@ Um Dock no lugar da barra do Windows.
 
 ![Monitor com o NOVA Dock no pé da tela](imagens/02-dock.jpg)
 
+
+
+https://github.com/user-attachments/assets/b41e0aad-2ce2-472a-bb8b-bb9d818c7db2
+
+
+
 ### Arquivos, com conferência antes
 
 Você pede, ela mostra o que vai mudar e só faz depois do seu aceite. Precisa de uma chave do Gemini ou da OpenAI.
 
 ![Pedido para organizar uma pasta, com os botões Cancelar e Autorizar](imagens/03-organizacao.jpg)
 
+
+https://github.com/user-attachments/assets/1cef8c40-1348-4ecb-850d-1b9563e4ec9f
+
+
+
 ### Seu dia
 
 ![Cartão de bom dia com hora, lembrete e clima](imagens/04-bom-dia.jpg)
+
+
+https://github.com/user-attachments/assets/35ce4672-e2ee-4b9f-9780-41f37735b38e
+
+
 
 ### Música na barra
 
 ![Player de música aberto abaixo da barra](imagens/05-musica.jpg)
 
+
+https://github.com/user-attachments/assets/447f755b-3224-41e3-88d4-8d24a177362d
+
+
+
 ### Busca, arquivos, luzes e PC
 
 ![Quatro painéis: busca, envio de arquivos, iluminação e estado do computador](imagens/06-comandos.jpg)
 
-*Imagens de demonstração, com dados fictícios.*
+
+https://github.com/user-attachments/assets/a41f4247-7e1e-4f54-932a-2d6f3bc2fc32
+
+
+
+
+https://github.com/user-attachments/assets/d4cb9780-0f9f-4916-be8c-16610a6b676e
+
+
+
+*Imagens e vídeos de demonstração, com dados fictícios.*
 
 ## Baixar
 
