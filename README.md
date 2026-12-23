@@ -1,12 +1,42 @@
 # Nova
 
+![Oi. Eu sou a NOVA. Sua assistente no Windows](imagens/01-capa.jpg)
+
 Assistente de desktop para Windows: uma barra no topo da tela, com conversa por texto e voz, controles do sistema e um rosto que reage ao que acontece.
 
 > **Versão beta.** Este repositório guarda só as versões para baixar e as notas de cada uma. O código não fica aqui.
 
+## Conheça
+
+### NOVA Dock
+
+Um Dock no lugar da barra do Windows.
+
+![Monitor com o NOVA Dock no pé da tela](imagens/02-dock.jpg)
+
+### Arquivos, com conferência antes
+
+Você pede, ela mostra o que vai mudar e só faz depois do seu aceite. Precisa de uma chave do Gemini ou da OpenAI.
+
+![Pedido para organizar uma pasta, com os botões Cancelar e Autorizar](imagens/03-organizacao.jpg)
+
+### Seu dia
+
+![Cartão de bom dia com hora, lembrete e clima](imagens/04-bom-dia.jpg)
+
+### Música na barra
+
+![Player de música aberto abaixo da barra](imagens/05-musica.jpg)
+
+### Busca, arquivos, luzes e PC
+
+![Quatro painéis: busca, envio de arquivos, iluminação e estado do computador](imagens/06-comandos.jpg)
+
+*Imagens de demonstração, com dados fictícios.*
+
 ## Baixar
 
-Abra a **[última versão](../../releases/latest)** e baixe o `Nova-Setup-<versão>.exe`.
+Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.35.0)** (`Nova-Setup-1.35.0.exe`). Depois de instalada, a própria Nova avisa das versões novas.
 
 - Windows 11, 64 bits. No Windows 10 ela ainda não foi testada.
 - O instalador tem cerca de 370 MB, porque traz a voz e o reconhecimento de fala que funcionam sem internet.
