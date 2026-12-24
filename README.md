@@ -67,11 +67,19 @@ https://github.com/user-attachments/assets/d4cb9780-0f9f-4916-be8c-16610a6b676e
 
 ## Baixar
 
-Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.35.0)** (`Nova-Setup-1.35.0.exe`). Depois de instalada, a própria Nova avisa das versões novas.
+Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.42.4)** (`Nova-Setup-1.42.4.exe`). Depois de instalada, a própria Nova avisa das versões novas.
 
 - Windows 11, 64 bits. No Windows 10 ela ainda não foi testada.
 - O instalador tem cerca de 370 MB, porque traz a voz e o reconhecimento de fala que funcionam sem internet.
 - Na primeira vez, o Windows pode mostrar "O Windows protegeu o computador". Clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem certificado de editor.
+
+## Acesso por convite
+
+Desde a versão 1.42.0, a Nova pede uma ativação com o e-mail e o código do convite. Num PC novo, ela pede isso ao abrir.
+
+- Quem já usava a Nova tem até **31/01/2027** para ativar.
+- Cada pessoa pode usar a Nova em até 3 PCs.
+- Dúvidas: novadock.acesso@gmail.com
 
 ## Atualizações
 
@@ -83,6 +91,8 @@ Depois de instalada, a Nova procura versões novas aqui e avisa quando houver um
 - Para procurar, a Nova só baixa arquivos deste repositório. Ela não envia nome, e-mail, chaves nem dados do PC. A procura automática pode ser desligada em **Configurações > Atualizações**.
 
 ## Privacidade
+
+Para ativar e conferir o acesso, a Nova envia ao servidor de acesso o seu e-mail, o código e um identificador do PC. Conversas e chaves das APIs não vão para ele.
 
 As conversas, as preferências e as chaves das APIs ficam no seu PC. O que sai depende do que você liga: o cérebro na nuvem (OpenAI ou Gemini, com a sua chave), a pesquisa na internet, o clima e as integrações. Com o cérebro local (Ollama), a conversa não sai do PC.
 
