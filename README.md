@@ -67,7 +67,7 @@ https://github.com/user-attachments/assets/d4cb9780-0f9f-4916-be8c-16610a6b676e
 
 ## Baixar
 
-Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.42.4)** (`Nova-Setup-1.42.4.exe`). Depois de instalada, a própria Nova avisa das versões novas.
+Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.43.3)** (`Nova-Setup-1.43.3.exe`). Depois de instalada, a própria Nova avisa das versões novas.
 
 - Windows 11, 64 bits. No Windows 10 ela ainda não foi testada.
 - O instalador tem cerca de 370 MB, porque traz a voz e o reconhecimento de fala que funcionam sem internet.
