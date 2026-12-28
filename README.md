@@ -67,13 +67,13 @@ https://github.com/user-attachments/assets/d4cb9780-0f9f-4916-be8c-16610a6b676e
 
 ### NOVA no celular Android
 
-Converse com a NOVA, troque arquivos com o PC e use os controles dele pelo celular. Vem desligado: ative em **Configurações > Integrações** e leia o QR code.
+Converse com a NOVA, jogue arquivos do celular para o PC e do PC para o celular e use os controles dele. Vem desligado: ative em **Configurações > Integrações** e leia o QR code.
 
 *Imagens e vídeos de demonstração, com dados fictícios.*
 
 ## Baixar
 
-Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.43.3)** (`Nova-Setup-1.43.3.exe`). Depois de instalada, a própria Nova avisa das versões novas.
+Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.44.0)** (`Nova-Setup-1.44.0.exe`). Na primeira abertura, ela mede o PC e sugere o que deixar ligado. Depois, a própria Nova avisa das versões novas.
 
 - Windows 11, 64 bits. No Windows 10 ela ainda não foi testada.
 - O instalador tem cerca de 370 MB, porque traz a voz e o reconhecimento de fala que funcionam sem internet.
@@ -103,6 +103,8 @@ Para ativar e conferir o acesso, a Nova envia ao servidor de acesso o seu e-mail
 As conversas, as preferências e as chaves das APIs ficam no seu PC. O que sai depende do que você liga: o cérebro na nuvem (OpenAI ou Gemini, com a sua chave), a pesquisa na internet, o clima e as integrações. Com o cérebro local (Ollama), a conversa não sai do PC.
 
 Com uma chave **grátis** do Gemini, o Google pode usar as suas conversas para melhorar os produtos dele. Com a chave paga, não. Evite dados sigilosos na chave grátis.
+
+**Relatar problema:** nada é enviado sozinho. Você vê o que vai junto antes de clicar em Enviar. Saiba como usamos os dados no [aviso de privacidade](https://einova.com.br/privacidade).
 
 ## Licenças
 
