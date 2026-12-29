@@ -73,7 +73,7 @@ Converse com a NOVA, jogue arquivos do celular para o PC e do PC para o celular 
 
 ## Baixar
 
-Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.44.0)** (`Nova-Setup-1.44.0.exe`). Na primeira abertura, ela mede o PC e sugere o que deixar ligado. Depois, a própria Nova avisa das versões novas.
+Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.44.3)** (`Nova-Setup-1.44.3.exe`). Na primeira abertura, ela mede o PC e sugere o que deixar ligado. Depois, a própria Nova avisa das versões novas.
 
 - Windows 11, 64 bits. No Windows 10 ela ainda não foi testada.
 - O instalador tem cerca de 370 MB, porque traz a voz e o reconhecimento de fala que funcionam sem internet.
