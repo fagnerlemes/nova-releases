@@ -73,10 +73,10 @@ Converse com a NOVA, jogue arquivos do celular para o PC e do PC para o celular 
 
 ## Baixar
 
-Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.44.3)** (`Nova-Setup-1.44.3.exe`). Na primeira abertura, ela mede o PC e sugere o que deixar ligado. Depois, a própria Nova avisa das versões novas.
+Baixe o **[instalador mais recente](https://github.com/fagnerlemes/nova-releases/releases/tag/v1.46.0)** (`Nova-Setup-1.46.0.exe`). Na primeira abertura, ela mede o PC e sugere o que deixar ligado. Depois, a própria Nova avisa das versões novas.
 
 - Windows 11, 64 bits. No Windows 10 ela ainda não foi testada.
-- O instalador tem cerca de 370 MB, porque traz a voz e o reconhecimento de fala que funcionam sem internet.
+- O instalador tem cerca de 350 MB, porque traz o reconhecimento de fala que funciona sem internet. A voz em português é baixada no primeiro uso (354 MB); até lá, ela responde por escrito.
 - Na primeira vez, o Windows pode mostrar "O Windows protegeu o computador". Clique em **Mais informações** e depois em **Executar assim mesmo**. O aviso aparece porque o instalador ainda não tem certificado de editor.
 
 ## Acesso por convite
@@ -108,4 +108,4 @@ Com uma chave **grátis** do Gemini, o Google pode usar as suas conversas para m
 
 ## Licenças
 
-A Nova usa componentes de terceiros, como Electron, Piper, eSpeak NG e whisper.cpp. Os avisos e licenças vão junto da instalação, na pasta `resources\licencas`.
+A Nova usa componentes de terceiros, como Electron, Piper, eSpeak NG, Kokoro e whisper.cpp. Os avisos e licenças vão junto da instalação, na pasta `resources\licencas`.
